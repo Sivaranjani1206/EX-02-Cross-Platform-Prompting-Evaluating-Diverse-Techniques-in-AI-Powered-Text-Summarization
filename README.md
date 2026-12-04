@@ -1,10 +1,10 @@
 # EX-02: CROSS-PLATFORM PROMPTING – EVALUATING DIVERSE TECHNIQUES IN AI-POWERED TEXT SUMMARIZATION
 
-1. AIM
+## 1. AIM
 
 To evaluate and compare the effectiveness of different prompting techniques (Zero-Shot, Few-Shot, Chain-of-Thought and Role-Based) across four AI platforms (ChatGPT, Claude, Meta AI and DeepSeek) for summarizing a technical article on "The Basics of Blockchain Technology" based on accuracy, coherence, simplicity, speed and user experience.
 
-2. SCENARIO
+## 2. SCENARIO
 
 You are part of a content curation team for an educational platform that delivers quick summaries of research papers to undergraduate students. Your task is to summarize a 500-word technical article on "The Basics of Blockchain Technology" using multiple AI platforms and prompting strategies.
 
